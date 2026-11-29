@@ -246,7 +246,7 @@
     });
     window.addEventListener("popstate", () => { if (!root.hidden && !isHash()) hide(); });
   }
-  const HASH = "#إحصاءات";
+  const HASH = "#" + ((window.Lib && window.Lib.site && window.Lib.site.statsKey) || window.__statsKey || "إحصاءات");
   const isHash = () => { try { return decodeURIComponent(location.hash) === HASH; } catch (e) { return false; } };
 
   function open(d) {

@@ -667,3 +667,5 @@
 @media (max-width:520px){.hs-l{justify-content:center}}
 .hsocial{margin-bottom:48px}
 @media (max-width:900px){.hsocial{margin-bottom:56px}}
+/* زر «الإحصاءات التفصيلية» مخفي إذا كانت برابط خاص (site.statsKey) */
+.home .st-more[hidden]{display:none}
