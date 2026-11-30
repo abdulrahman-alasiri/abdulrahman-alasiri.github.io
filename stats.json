@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T23:05Z",
- "total": 2548,
- "last28": 2548,
+ "updated": "2026-11-30T00:03Z",
+ "total": 2554,
+ "last28": 2554,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1349
+   "count": 1353
   },
   {
    "code": "EG",
@@ -79,14 +79,14 @@
    "count": 19
   },
   {
-   "code": "OM",
-   "name": "Oman",
+   "code": "BH",
+   "name": "Bahrain",
    "count": 17
   },
   {
-   "code": "BH",
-   "name": "Bahrain",
-   "count": 16
+   "code": "OM",
+   "name": "Oman",
+   "count": 17
   },
   {
    "code": "SD",
@@ -149,6 +149,11 @@
    "count": 6
   },
   {
+   "code": "PL",
+   "name": "Poland",
+   "count": 6
+  },
+  {
    "code": "CA",
    "name": "Canada",
    "count": 5
@@ -171,11 +176,6 @@
   {
    "code": "MY",
    "name": "Malaysia",
-   "count": 5
-  },
-  {
-   "code": "PL",
-   "name": "Poland",
    "count": 5
   },
   {
@@ -255,10 +255,6 @@
   }
  ],
  "daily": [
-  [
-   "2026-09-01",
-   0
-  ],
   [
    "2026-09-02",
    0
@@ -614,6 +610,10 @@
   [
    "2026-11-29",
    1745
+  ],
+  [
+   "2026-11-30",
+   53
   ]
  ],
  "pages": [
@@ -682,11 +682,11 @@
    "count": 20
   },
   {
-   "path": "/book/b57",
-   "count": 18
+   "path": "/book/b05",
+   "count": 19
   },
   {
-   "path": "/book/b05",
+   "path": "/book/b57",
    "count": 18
   },
   {
@@ -698,11 +698,11 @@
    "count": 17
   },
   {
-   "path": "/book/b55",
-   "count": 16
+   "path": "/book/b51",
+   "count": 17
   },
   {
-   "path": "/book/b51",
+   "path": "/book/b55",
    "count": 16
   },
   {
@@ -810,6 +810,10 @@
    "count": 5
   },
   {
+   "path": "/book/b56",
+   "count": 5
+  },
+  {
    "path": "/book/b40",
    "count": 5
   },
@@ -832,10 +836,6 @@
   {
    "path": "/book/b34",
    "count": 5
-  },
-  {
-   "path": "/book/b56",
-   "count": 4
   },
   {
    "path": "/book/b33",
@@ -882,7 +882,7 @@
   {
    "id": "",
    "name": "",
-   "count": 1467
+   "count": 1472
   },
   {
    "id": "Telegram Messenger",
@@ -959,7 +959,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 2343
+   "count": 2347
   },
   {
    "id": "tablet",
@@ -969,7 +969,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 93
+   "count": 95
   },
   {
    "id": "desktophd",
