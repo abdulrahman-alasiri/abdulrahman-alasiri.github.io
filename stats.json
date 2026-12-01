@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-01T11:32Z",
- "total": 3103,
- "last28": 3103,
+ "updated": "2026-12-01T14:29Z",
+ "total": 3169,
+ "last28": 3169,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1639
+   "count": 1669
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 514
+   "count": 523
   },
   {
    "code": "DZ",
    "name": "Algeria",
-   "count": 151
+   "count": 154
   },
   {
    "code": "MA",
    "name": "Morocco",
-   "count": 91
+   "count": 93
   },
   {
    "code": "SY",
@@ -36,17 +36,22 @@
   {
    "code": "TR",
    "name": "Turkey",
-   "count": 44
+   "count": 45
   },
   {
    "code": "US",
    "name": "United States",
-   "count": 40
+   "count": 41
   },
   {
    "code": "KW",
    "name": "Kuwait",
    "count": 39
+  },
+  {
+   "code": "JO",
+   "name": "Hashemite Kingdom of Jordan",
+   "count": 35
   },
   {
    "code": "IQ",
@@ -59,8 +64,8 @@
    "count": 31
   },
   {
-   "code": "JO",
-   "name": "Hashemite Kingdom of Jordan",
+   "code": "NL",
+   "name": "Netherlands",
    "count": 30
   },
   {
@@ -69,13 +74,13 @@
    "count": 28
   },
   {
-   "code": "NL",
-   "name": "Netherlands",
-   "count": 28
-  },
-  {
    "code": "OM",
    "name": "Oman",
+   "count": 25
+  },
+  {
+   "code": "SD",
+   "name": "Sudan",
    "count": 25
   },
   {
@@ -94,9 +99,9 @@
    "count": 22
   },
   {
-   "code": "SD",
-   "name": "Sudan",
-   "count": 22
+   "code": "TN",
+   "name": "Tunisia",
+   "count": 19
   },
   {
    "code": "GH",
@@ -104,19 +109,14 @@
    "count": 15
   },
   {
-   "code": "TN",
-   "name": "Tunisia",
+   "code": "LY",
+   "name": "Libya",
    "count": 15
   },
   {
    "code": "IL",
    "name": "Israel",
    "count": 14
-  },
-  {
-   "code": "LY",
-   "name": "Libya",
-   "count": 13
   },
   {
    "code": "SO",
@@ -184,6 +184,11 @@
    "count": 5
   },
   {
+   "code": "AF",
+   "name": "Afghanistan",
+   "count": 4
+  },
+  {
    "code": "DJ",
    "name": "Djibouti",
    "count": 4
@@ -199,19 +204,14 @@
    "count": 4
   },
   {
+   "code": "UA",
+   "name": "Ukraine",
+   "count": 4
+  },
+  {
    "code": "IE",
    "name": "Ireland",
    "count": 3
-  },
-  {
-   "code": "UA",
-   "name": "Ukraine",
-   "count": 3
-  },
-  {
-   "code": "AF",
-   "name": "Afghanistan",
-   "count": 2
   },
   {
    "code": "AT",
@@ -613,13 +613,13 @@
   ],
   [
    "2026-12-01",
-   159
+   225
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 196
+   "count": 198
   },
   {
    "path": "/book/b29",
@@ -627,15 +627,15 @@
   },
   {
    "path": "/book/b01",
-   "count": 85
+   "count": 87
   },
   {
    "path": "/book/b19",
-   "count": 83
+   "count": 87
   },
   {
    "path": "/book/b36",
-   "count": 81
+   "count": 86
   },
   {
    "path": "/book/b49",
@@ -643,14 +643,14 @@
   },
   {
    "path": "/book/b47",
-   "count": 57
-  },
-  {
-   "path": "/book/b46",
-   "count": 48
+   "count": 58
   },
   {
    "path": "/book/b38",
+   "count": 50
+  },
+  {
+   "path": "/book/b46",
    "count": 48
   },
   {
@@ -659,11 +659,11 @@
   },
   {
    "path": "/book/b02",
-   "count": 42
+   "count": 43
   },
   {
    "path": "/book/b03",
-   "count": 42
+   "count": 43
   },
   {
    "path": "/book/b28",
@@ -691,7 +691,7 @@
   },
   {
    "path": "/book/b68",
-   "count": 22
+   "count": 23
   },
   {
    "path": "/book/b66",
@@ -699,6 +699,10 @@
   },
   {
    "path": "/book/b55",
+   "count": 20
+  },
+  {
+   "path": "/book/b51",
    "count": 19
   },
   {
@@ -714,10 +718,6 @@
    "count": 17
   },
   {
-   "path": "/book/b51",
-   "count": 17
-  },
-  {
    "path": "/book/b16",
    "count": 15
   },
@@ -727,6 +727,10 @@
   },
   {
    "path": "/book/b44",
+   "count": 14
+  },
+  {
+   "path": "/book/b43",
    "count": 13
   },
   {
@@ -734,19 +738,19 @@
    "count": 13
   },
   {
+   "path": "/book/b45",
+   "count": 13
+  },
+  {
    "path": "/book/b54",
    "count": 13
   },
   {
-   "path": "/book/b43",
-   "count": 12
+   "path": "/book/b09",
+   "count": 13
   },
   {
    "path": "/book/b39",
-   "count": 12
-  },
-  {
-   "path": "/book/b45",
    "count": 12
   },
   {
@@ -755,10 +759,6 @@
   },
   {
    "path": "/book/b52",
-   "count": 12
-  },
-  {
-   "path": "/book/b09",
    "count": 12
   },
   {
@@ -771,6 +771,10 @@
   },
   {
    "path": "/book/b65",
+   "count": 10
+  },
+  {
+   "path": "/book/b48",
    "count": 10
   },
   {
@@ -794,8 +798,8 @@
    "count": 8
   },
   {
-   "path": "/book/b48",
-   "count": 8
+   "path": "/book/b37",
+   "count": 7
   },
   {
    "path": "/book/b58",
@@ -810,7 +814,7 @@
    "count": 6
   },
   {
-   "path": "/book/b37",
+   "path": "/book/b40",
    "count": 6
   },
   {
@@ -835,10 +839,6 @@
   },
   {
    "path": "/book/b56",
-   "count": 5
-  },
-  {
-   "path": "/book/b40",
    "count": 5
   },
   {
@@ -890,21 +890,21 @@
   {
    "id": "",
    "name": "",
-   "count": 1787
+   "count": 1822
   },
   {
    "id": "Telegram Messenger",
    "name": "Telegram Messenger",
-   "count": 37
-  },
-  {
-   "id": "org.telegram.plus",
-   "name": "org.telegram.plus",
-   "count": 9
+   "count": 40
   },
   {
    "id": "www.facebook.com",
    "name": "www.facebook.com",
+   "count": 10
+  },
+  {
+   "id": "org.telegram.plus",
+   "name": "org.telegram.plus",
    "count": 9
   },
   {
@@ -977,22 +977,22 @@
   {
    "id": "phone",
    "name": "",
-   "count": 2814
+   "count": 2876
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 132
+   "count": 134
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 148
+   "count": 149
   },
   {
    "id": "desktophd",
    "name": "",
-   "count": 9
+   "count": 10
   }
  ]
 }
