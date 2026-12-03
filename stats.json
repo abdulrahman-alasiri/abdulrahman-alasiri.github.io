@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-03T03:55Z",
- "total": 3471,
- "last28": 3471,
+ "updated": "2026-12-03T06:45Z",
+ "total": 3493,
+ "last28": 3493,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1809
+   "count": 1821
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 604
+   "count": 605
   },
   {
    "code": "DZ",
@@ -26,7 +26,7 @@
   {
    "code": "SY",
    "name": "Syria",
-   "count": 76
+   "count": 78
   },
   {
    "code": "AE",
@@ -44,13 +44,13 @@
    "count": 44
   },
   {
-   "code": "JO",
-   "name": "Hashemite Kingdom of Jordan",
-   "count": 39
-  },
-  {
    "code": "KW",
    "name": "Kuwait",
+   "count": 42
+  },
+  {
+   "code": "JO",
+   "name": "Hashemite Kingdom of Jordan",
    "count": 39
   },
   {
@@ -139,6 +139,11 @@
    "count": 10
   },
   {
+   "code": "ET",
+   "name": "Ethiopia",
+   "count": 8
+  },
+  {
    "code": "NG",
    "name": "Nigeria",
    "count": 8
@@ -196,11 +201,6 @@
   {
    "code": "DJ",
    "name": "Djibouti",
-   "count": 4
-  },
-  {
-   "code": "ET",
-   "name": "Ethiopia",
    "count": 4
   },
   {
@@ -613,13 +613,13 @@
   ],
   [
    "2026-12-03",
-   20
+   42
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 215
+   "count": 216
   },
   {
    "path": "/book/b01",
@@ -631,11 +631,11 @@
   },
   {
    "path": "/book/b19",
-   "count": 94
+   "count": 95
   },
   {
    "path": "/book/b29",
-   "count": 94
+   "count": 95
   },
   {
    "path": "/book/b49",
@@ -643,7 +643,7 @@
   },
   {
    "path": "/book/b47",
-   "count": 66
+   "count": 67
   },
   {
    "path": "/book/b38",
@@ -666,16 +666,16 @@
    "count": 45
   },
   {
-   "path": "/book/b28",
-   "count": 35
+   "path": "/book/b27",
+   "count": 37
   },
   {
-   "path": "/book/b27",
-   "count": 35
+   "path": "/book/b28",
+   "count": 36
   },
   {
    "path": "/book/b32",
-   "count": 31
+   "count": 32
   },
   {
    "path": "/book/b05",
@@ -690,23 +690,23 @@
    "count": 25
   },
   {
-   "path": "/book/b68",
+   "path": "/book/b08",
    "count": 24
   },
   {
-   "path": "/book/b08",
-   "count": 23
+   "path": "/book/b68",
+   "count": 24
   },
   {
    "path": "/book/b66",
    "count": 23
   },
   {
-   "path": "/book/b25",
-   "count": 20
+   "path": "/book/b55",
+   "count": 21
   },
   {
-   "path": "/book/b55",
+   "path": "/book/b25",
    "count": 20
   },
   {
@@ -718,23 +718,27 @@
    "count": 18
   },
   {
+   "path": "/book/b04",
+   "count": 18
+  },
+  {
    "path": "/book/b16",
    "count": 17
   },
   {
-   "path": "/book/b04",
-   "count": 17
+   "path": "/book/b43",
+   "count": 16
   },
   {
-   "path": "/book/b43",
-   "count": 15
+   "path": "/book/b54",
+   "count": 16
   },
   {
    "path": "/book/b62",
    "count": 15
   },
   {
-   "path": "/book/b54",
+   "path": "/book/b60",
    "count": 15
   },
   {
@@ -746,15 +750,11 @@
    "count": 14
   },
   {
-   "path": "/book/b60",
+   "path": "/book/b52",
    "count": 14
   },
   {
    "path": "/book/b45",
-   "count": 13
-  },
-  {
-   "path": "/book/b52",
    "count": 13
   },
   {
@@ -772,6 +772,10 @@
   {
    "path": "/book/b53",
    "count": 11
+  },
+  {
+   "path": "/book/b24",
+   "count": 10
   },
   {
    "path": "/book/b20",
@@ -794,15 +798,15 @@
    "count": 9
   },
   {
-   "path": "/book/b24",
-   "count": 9
-  },
-  {
    "path": "/book/b14",
    "count": 8
   },
   {
    "path": "/book/b40",
+   "count": 7
+  },
+  {
+   "path": "/book/b07",
    "count": 7
   },
   {
@@ -819,10 +823,6 @@
   },
   {
    "path": "/book/b15",
-   "count": 6
-  },
-  {
-   "path": "/book/b07",
    "count": 6
   },
   {
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2009
+   "count": 2013
   },
   {
    "id": "Telegram Messenger",
@@ -928,6 +928,11 @@
    "count": 2
   },
   {
+   "id": "ir.ilmili.telegraph",
+   "name": "ir.ilmili.telegraph",
+   "count": 2
+  },
+  {
    "id": "org.telegram.messenger.web",
    "name": "org.telegram.messenger.web",
    "count": 2
@@ -940,11 +945,6 @@
   {
    "id": "com.radolyn.ayugram",
    "name": "com.radolyn.ayugram",
-   "count": 1
-  },
-  {
-   "id": "ir.ilmili.telegraph",
-   "name": "ir.ilmili.telegraph",
    "count": 1
   },
   {
@@ -977,7 +977,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3136
+   "count": 3158
   },
   {
    "id": "tablet",
