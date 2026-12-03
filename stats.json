@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-03T06:45Z",
- "total": 3493,
- "last28": 3493,
+ "updated": "2026-12-03T10:02Z",
+ "total": 3507,
+ "last28": 3507,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1821
+   "count": 1830
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 605
+   "count": 607
   },
   {
    "code": "DZ",
    "name": "Algeria",
-   "count": 163
+   "count": 165
   },
   {
    "code": "MA",
    "name": "Morocco",
-   "count": 100
+   "count": 101
   },
   {
    "code": "SY",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-03",
-   42
+   56
   ]
  ],
  "pages": [
@@ -623,18 +623,18 @@
   },
   {
    "path": "/book/b01",
-   "count": 103
+   "count": 105
   },
   {
    "path": "/book/b36",
    "count": 102
   },
   {
-   "path": "/book/b19",
-   "count": 95
+   "path": "/book/b29",
+   "count": 96
   },
   {
-   "path": "/book/b29",
+   "path": "/book/b19",
    "count": 95
   },
   {
@@ -682,12 +682,12 @@
    "count": 29
   },
   {
-   "path": "/book/b67",
+   "path": "/book/b57",
    "count": 26
   },
   {
-   "path": "/book/b57",
-   "count": 25
+   "path": "/book/b67",
+   "count": 26
   },
   {
    "path": "/book/b08",
@@ -730,12 +730,12 @@
    "count": 16
   },
   {
-   "path": "/book/b54",
+   "path": "/book/b62",
    "count": 16
   },
   {
-   "path": "/book/b62",
-   "count": 15
+   "path": "/book/b54",
+   "count": 16
   },
   {
    "path": "/book/b60",
@@ -854,11 +854,11 @@
    "count": 5
   },
   {
-   "path": "/book/b23",
-   "count": 4
+   "path": "/book/b21",
+   "count": 5
   },
   {
-   "path": "/book/b21",
+   "path": "/book/b23",
    "count": 4
   },
   {
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2013
+   "count": 2022
   },
   {
    "id": "Telegram Messenger",
@@ -898,14 +898,14 @@
    "count": 44
   },
   {
-   "id": "www.facebook.com",
-   "name": "www.facebook.com",
+   "id": "org.telegram.plus",
+   "name": "org.telegram.plus",
    "count": 10
   },
   {
-   "id": "org.telegram.plus",
-   "name": "org.telegram.plus",
-   "count": 9
+   "id": "www.facebook.com",
+   "name": "www.facebook.com",
+   "count": 10
   },
   {
    "id": "search-dra.dt.dbankcloud.com",
@@ -977,17 +977,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3158
+   "count": 3166
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 145
+   "count": 150
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 180
+   "count": 181
   },
   {
    "id": "desktophd",
