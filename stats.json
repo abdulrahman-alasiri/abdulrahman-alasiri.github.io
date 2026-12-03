@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-03T15:50Z",
- "total": 3557,
- "last28": 3557,
+ "updated": "2026-12-03T18:18Z",
+ "total": 3583,
+ "last28": 3583,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1851
+   "count": 1861
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 613
+   "count": 622
   },
   {
    "code": "DZ",
@@ -21,7 +21,7 @@
   {
    "code": "MA",
    "name": "Morocco",
-   "count": 103
+   "count": 106
   },
   {
    "code": "SY",
@@ -36,7 +36,7 @@
   {
    "code": "TR",
    "name": "Turkey",
-   "count": 48
+   "count": 49
   },
   {
    "code": "US",
@@ -51,7 +51,7 @@
   {
    "code": "JO",
    "name": "Hashemite Kingdom of Jordan",
-   "count": 40
+   "count": 41
   },
   {
    "code": "IQ",
@@ -101,7 +101,7 @@
   {
    "code": "IL",
    "name": "Israel",
-   "count": 21
+   "count": 23
   },
   {
    "code": "YE",
@@ -613,29 +613,29 @@
   ],
   [
    "2026-12-03",
-   106
+   132
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 221
+   "count": 223
   },
   {
    "path": "/book/b01",
-   "count": 107
+   "count": 108
   },
   {
    "path": "/book/b36",
    "count": 104
   },
   {
-   "path": "/book/b29",
-   "count": 97
+   "path": "/book/b19",
+   "count": 98
   },
   {
-   "path": "/book/b19",
-   "count": 95
+   "path": "/book/b29",
+   "count": 97
   },
   {
    "path": "/book/b49",
@@ -691,7 +691,7 @@
   },
   {
    "path": "/book/b08",
-   "count": 24
+   "count": 25
   },
   {
    "path": "/book/b68",
@@ -710,6 +710,10 @@
    "count": 20
   },
   {
+   "path": "/book/b04",
+   "count": 20
+  },
+  {
    "path": "/book/b51",
    "count": 20
   },
@@ -719,10 +723,6 @@
   },
   {
    "path": "/book/b59",
-   "count": 18
-  },
-  {
-   "path": "/book/b04",
    "count": 18
   },
   {
@@ -742,6 +742,10 @@
    "count": 15
   },
   {
+   "path": "/book/b09",
+   "count": 15
+  },
+  {
    "path": "/book/b44",
    "count": 14
   },
@@ -751,10 +755,6 @@
   },
   {
    "path": "/book/b52",
-   "count": 14
-  },
-  {
-   "path": "/book/b09",
    "count": 14
   },
   {
@@ -802,6 +802,10 @@
    "count": 8
   },
   {
+   "path": "/book/b63",
+   "count": 8
+  },
+  {
    "path": "/book/b14",
    "count": 8
   },
@@ -811,10 +815,6 @@
   },
   {
    "path": "/book/b58",
-   "count": 7
-  },
-  {
-   "path": "/book/b63",
    "count": 7
   },
   {
@@ -890,12 +890,12 @@
   {
    "id": "",
    "name": "",
-   "count": 2051
+   "count": 2067
   },
   {
    "id": "Telegram Messenger",
    "name": "Telegram Messenger",
-   "count": 44
+   "count": 45
   },
   {
    "id": "org.telegram.plus",
@@ -977,12 +977,12 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3207
+   "count": 3230
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 157
+   "count": 160
   },
   {
    "id": "desktop",
