@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-04T06:21Z",
- "total": 3684,
- "last28": 3684,
+ "updated": "2026-12-04T08:43Z",
+ "total": 3709,
+ "last28": 3709,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1890
+   "count": 1897
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 663
+   "count": 664
   },
   {
    "code": "DZ",
    "name": "Algeria",
-   "count": 173
+   "count": 177
   },
   {
    "code": "MA",
@@ -52,6 +52,11 @@
    "code": "JO",
    "name": "Hashemite Kingdom of Jordan",
    "count": 41
+  },
+  {
+   "code": "PS",
+   "name": "Palestine",
+   "count": 37
   },
   {
    "code": "IQ",
@@ -92,11 +97,6 @@
    "code": "SD",
    "name": "Sudan",
    "count": 25
-  },
-  {
-   "code": "PS",
-   "name": "Palestine",
-   "count": 24
   },
   {
    "code": "IL",
@@ -613,13 +613,13 @@
   ],
   [
    "2026-12-04",
-   75
+   100
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 229
+   "count": 230
   },
   {
    "path": "/book/b01",
@@ -631,7 +631,7 @@
   },
   {
    "path": "/book/b19",
-   "count": 102
+   "count": 103
   },
   {
    "path": "/book/b29",
@@ -639,7 +639,7 @@
   },
   {
    "path": "/book/b49",
-   "count": 74
+   "count": 75
   },
   {
    "path": "/book/b47",
@@ -647,11 +647,11 @@
   },
   {
    "path": "/book/b38",
-   "count": 57
+   "count": 58
   },
   {
    "path": "/book/b46",
-   "count": 50
+   "count": 51
   },
   {
    "path": "/book/b02",
@@ -659,7 +659,7 @@
   },
   {
    "path": "/book/b03",
-   "count": 45
+   "count": 46
   },
   {
    "path": "/book/b64",
@@ -667,7 +667,7 @@
   },
   {
    "path": "/book/b28",
-   "count": 41
+   "count": 42
   },
   {
    "path": "/book/b27",
@@ -678,28 +678,28 @@
    "count": 34
   },
   {
+   "path": "/book/b57",
+   "count": 32
+  },
+  {
    "path": "/book/b05",
    "count": 31
   },
   {
-   "path": "/book/b57",
-   "count": 30
+   "path": "/book/b67",
+   "count": 27
   },
   {
    "path": "/book/b08",
    "count": 26
   },
   {
-   "path": "/book/b67",
-   "count": 26
-  },
-  {
    "path": "/book/b68",
-   "count": 24
+   "count": 25
   },
   {
    "path": "/book/b66",
-   "count": 24
+   "count": 25
   },
   {
    "path": "/book/b25",
@@ -746,6 +746,10 @@
    "count": 15
   },
   {
+   "path": "/book/b65",
+   "count": 15
+  },
+  {
    "path": "/book/b09",
    "count": 15
   },
@@ -758,10 +762,6 @@
    "count": 14
   },
   {
-   "path": "/book/b65",
-   "count": 14
-  },
-  {
    "path": "/book/b45",
    "count": 13
   },
@@ -770,19 +770,19 @@
    "count": 12
   },
   {
+   "path": "/book/b24",
+   "count": 12
+  },
+  {
+   "path": "/book/b20",
+   "count": 12
+  },
+  {
    "path": "/book/b53",
    "count": 12
   },
   {
    "path": "/book/b37",
-   "count": 11
-  },
-  {
-   "path": "/book/b24",
-   "count": 11
-  },
-  {
-   "path": "/book/b20",
    "count": 11
   },
   {
@@ -818,11 +818,19 @@
    "count": 8
   },
   {
+   "path": "/book/b33",
+   "count": 7
+  },
+  {
    "path": "/book/b58",
    "count": 7
   },
   {
    "path": "/book/b12",
+   "count": 7
+  },
+  {
+   "path": "/book/b13",
    "count": 7
   },
   {
@@ -834,15 +842,7 @@
    "count": 6
   },
   {
-   "path": "/book/b33",
-   "count": 6
-  },
-  {
    "path": "/book/b22",
-   "count": 6
-  },
-  {
-   "path": "/book/b13",
    "count": 6
   },
   {
@@ -866,12 +866,12 @@
    "count": 4
   },
   {
-   "path": "/book/b31",
+   "path": "/book/b26",
    "count": 3
   },
   {
-   "path": "/book/b26",
-   "count": 2
+   "path": "/book/b31",
+   "count": 3
   },
   {
    "path": "/book/b41",
@@ -890,12 +890,12 @@
   {
    "id": "",
    "name": "",
-   "count": 2107
+   "count": 2113
   },
   {
    "id": "Telegram Messenger",
    "name": "Telegram Messenger",
-   "count": 45
+   "count": 46
   },
   {
    "id": "org.telegram.plus",
@@ -977,17 +977,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3324
+   "count": 3338
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 165
+   "count": 173
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 185
+   "count": 188
   },
   {
    "id": "desktophd",
