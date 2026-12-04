@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-04T12:24Z",
- "total": 3748,
- "last28": 3748,
+ "updated": "2026-12-04T14:37Z",
+ "total": 3763,
+ "last28": 3763,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1927
+   "count": 1931
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 664
+   "count": 669
   },
   {
    "code": "DZ",
@@ -44,6 +44,11 @@
    "count": 46
   },
   {
+   "code": "PS",
+   "name": "Palestine",
+   "count": 43
+  },
+  {
    "code": "KW",
    "name": "Kuwait",
    "count": 42
@@ -52,11 +57,6 @@
    "code": "JO",
    "name": "Hashemite Kingdom of Jordan",
    "count": 41
-  },
-  {
-   "code": "PS",
-   "name": "Palestine",
-   "count": 37
   },
   {
    "code": "IQ",
@@ -613,17 +613,17 @@
   ],
   [
    "2026-12-04",
-   139
+   154
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 231
+   "count": 232
   },
   {
    "path": "/book/b01",
-   "count": 111
+   "count": 112
   },
   {
    "path": "/book/b36",
@@ -631,11 +631,11 @@
   },
   {
    "path": "/book/b19",
-   "count": 103
+   "count": 104
   },
   {
    "path": "/book/b29",
-   "count": 99
+   "count": 100
   },
   {
    "path": "/book/b49",
@@ -643,11 +643,11 @@
   },
   {
    "path": "/book/b47",
-   "count": 70
+   "count": 71
   },
   {
    "path": "/book/b38",
-   "count": 58
+   "count": 59
   },
   {
    "path": "/book/b46",
@@ -667,11 +667,11 @@
   },
   {
    "path": "/book/b28",
-   "count": 43
+   "count": 44
   },
   {
    "path": "/book/b27",
-   "count": 40
+   "count": 41
   },
   {
    "path": "/book/b32",
@@ -703,7 +703,7 @@
   },
   {
    "path": "/book/b04",
-   "count": 22
+   "count": 23
   },
   {
    "path": "/book/b25",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2136
+   "count": 2143
   },
   {
    "id": "Telegram Messenger",
@@ -977,12 +977,12 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3375
+   "count": 3386
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 175
+   "count": 179
   },
   {
    "id": "desktop",
