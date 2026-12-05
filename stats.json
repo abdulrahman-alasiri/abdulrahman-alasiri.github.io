@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T07:38Z",
- "total": 3859,
- "last28": 3859,
+ "updated": "2026-12-05T09:14Z",
+ "total": 3870,
+ "last28": 3870,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1978
+   "count": 1988
   },
   {
    "code": "EG",
@@ -111,7 +111,7 @@
   {
    "code": "TN",
    "name": "Tunisia",
-   "count": 20
+   "count": 21
   },
   {
    "code": "LY",
@@ -613,13 +613,13 @@
   ],
   [
    "2026-12-05",
-   48
+   59
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 235
+   "count": 236
   },
   {
    "path": "/book/b01",
@@ -639,7 +639,7 @@
   },
   {
    "path": "/book/b49",
-   "count": 77
+   "count": 78
   },
   {
    "path": "/book/b47",
@@ -671,7 +671,7 @@
   },
   {
    "path": "/book/b27",
-   "count": 41
+   "count": 42
   },
   {
    "path": "/book/b32",
@@ -687,7 +687,7 @@
   },
   {
    "path": "/book/b08",
-   "count": 30
+   "count": 31
   },
   {
    "path": "/book/b67",
@@ -766,6 +766,10 @@
    "count": 13
   },
   {
+   "path": "/book/b14",
+   "count": 13
+  },
+  {
    "path": "/book/b37",
    "count": 12
   },
@@ -786,7 +790,7 @@
    "count": 12
   },
   {
-   "path": "/book/b14",
+   "path": "/book/b48",
    "count": 11
   },
   {
@@ -799,10 +803,6 @@
   },
   {
    "path": "/book/b30",
-   "count": 10
-  },
-  {
-   "path": "/book/b48",
    "count": 10
   },
   {
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2184
+   "count": 2188
   },
   {
    "id": "Telegram Messenger",
@@ -968,6 +968,11 @@
    "count": 1
   },
   {
+   "id": "www.facebook.com",
+   "name": "www.facebook.com",
+   "count": 1
+  },
+  {
    "id": "www.petalsearch.com",
    "name": "www.petalsearch.com",
    "count": 1
@@ -977,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3459
+   "count": 3470
   },
   {
    "id": "tablet",
