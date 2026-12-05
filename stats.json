@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-05T12:10Z",
- "total": 3887,
- "last28": 3887,
+ "updated": "2026-12-05T13:28Z",
+ "total": 3902,
+ "last28": 3902,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1991
+   "count": 2001
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 692
+   "count": 695
   },
   {
    "code": "DZ",
@@ -106,12 +106,12 @@
   {
    "code": "YE",
    "name": "Yemen",
-   "count": 22
+   "count": 23
   },
   {
    "code": "TN",
    "name": "Tunisia",
-   "count": 21
+   "count": 22
   },
   {
    "code": "LY",
@@ -613,17 +613,17 @@
   ],
   [
    "2026-12-05",
-   76
+   91
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 236
+   "count": 237
   },
   {
    "path": "/book/b01",
-   "count": 115
+   "count": 118
   },
   {
    "path": "/book/b36",
@@ -643,7 +643,7 @@
   },
   {
    "path": "/book/b47",
-   "count": 72
+   "count": 73
   },
   {
    "path": "/book/b38",
@@ -655,11 +655,11 @@
   },
   {
    "path": "/book/b02",
-   "count": 54
+   "count": 56
   },
   {
    "path": "/book/b03",
-   "count": 47
+   "count": 48
   },
   {
    "path": "/book/b64",
@@ -706,12 +706,12 @@
    "count": 24
   },
   {
-   "path": "/book/b55",
+   "path": "/book/b25",
    "count": 23
   },
   {
-   "path": "/book/b25",
-   "count": 22
+   "path": "/book/b55",
+   "count": 23
   },
   {
    "path": "/book/b16",
@@ -786,12 +786,12 @@
    "count": 12
   },
   {
-   "path": "/book/b53",
+   "path": "/book/b48",
    "count": 12
   },
   {
-   "path": "/book/b48",
-   "count": 11
+   "path": "/book/b53",
+   "count": 12
   },
   {
    "path": "/book/b07",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2195
+   "count": 2201
   },
   {
    "id": "Telegram Messenger",
@@ -938,6 +938,11 @@
    "count": 2
   },
   {
+   "id": "www.facebook.com",
+   "name": "www.facebook.com",
+   "count": 2
+  },
+  {
    "id": "bing.com",
    "name": "bing.com",
    "count": 1
@@ -968,11 +973,6 @@
    "count": 1
   },
   {
-   "id": "www.facebook.com",
-   "name": "www.facebook.com",
-   "count": 1
-  },
-  {
    "id": "www.petalsearch.com",
    "name": "www.petalsearch.com",
    "count": 1
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3482
+   "count": 3497
   },
   {
    "id": "tablet",
