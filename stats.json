@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T21:07Z",
- "total": 3940,
- "last28": 3940,
+ "updated": "2026-12-05T22:05Z",
+ "total": 3941,
+ "last28": 3941,
  "countries": [
   {
    "code": "SA",
@@ -61,7 +61,7 @@
   {
    "code": "IQ",
    "name": "Iraq",
-   "count": 36
+   "count": 37
   },
   {
    "code": "DE",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2224
+   "count": 2225
   },
   {
    "id": "Telegram Messenger",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3530
+   "count": 3531
   },
   {
    "id": "tablet",
