@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T01:37Z",
- "total": 3955,
- "last28": 3955,
+ "updated": "2026-12-06T03:12Z",
+ "total": 3958,
+ "last28": 3958,
  "countries": [
   {
    "code": "SA",
@@ -79,6 +79,11 @@
    "count": 30
   },
   {
+   "code": "OM",
+   "name": "Oman",
+   "count": 30
+  },
+  {
    "code": "FR",
    "name": "France",
    "count": 29
@@ -87,11 +92,6 @@
    "code": "GB",
    "name": "United Kingdom",
    "count": 28
-  },
-  {
-   "code": "OM",
-   "name": "Oman",
-   "count": 27
   },
   {
    "code": "SD",
@@ -613,13 +613,13 @@
   ],
   [
    "2026-12-06",
-   15
+   18
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 240
+   "count": 242
   },
   {
    "path": "/book/b01",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2231
+   "count": 2233
   },
   {
    "id": "Telegram Messenger",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3545
+   "count": 3548
   },
   {
    "id": "tablet",
