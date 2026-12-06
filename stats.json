@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T15:05Z",
- "total": 4035,
- "last28": 4035,
+ "updated": "2026-12-06T16:06Z",
+ "total": 4036,
+ "last28": 4036,
  "countries": [
   {
    "code": "SA",
@@ -79,6 +79,11 @@
    "count": 31
   },
   {
+   "code": "YE",
+   "name": "Yemen",
+   "count": 31
+  },
+  {
    "code": "BH",
    "name": "Bahrain",
    "count": 30
@@ -86,11 +91,6 @@
   {
    "code": "OM",
    "name": "Oman",
-   "count": 30
-  },
-  {
-   "code": "YE",
-   "name": "Yemen",
    "count": 30
   },
   {
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-06",
-   95
+   96
   ]
  ],
  "pages": [
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2279
+   "count": 2280
   },
   {
    "id": "Telegram Messenger",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3607
+   "count": 3608
   },
   {
    "id": "tablet",
