@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T19:49Z",
- "total": 4128,
- "last28": 4128,
+ "updated": "2026-12-07T21:19Z",
+ "total": 4134,
+ "last28": 4134,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2140
+   "count": 2144
   },
   {
    "code": "EG",
@@ -16,7 +16,7 @@
   {
    "code": "DZ",
    "name": "Algeria",
-   "count": 201
+   "count": 203
   },
   {
    "code": "MA",
@@ -613,13 +613,13 @@
   ],
   [
    "2026-12-07",
-   80
+   84
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 249
+   "count": 251
   },
   {
    "path": "/book/b01",
@@ -631,7 +631,7 @@
   },
   {
    "path": "/book/b19",
-   "count": 112
+   "count": 113
   },
   {
    "path": "/book/b29",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2325
+   "count": 2329
   },
   {
    "id": "Telegram Messenger",
@@ -938,6 +938,11 @@
    "count": 2
   },
   {
+   "id": "t.me",
+   "name": "t.me",
+   "count": 2
+  },
+  {
    "id": "www.facebook.com",
    "name": "www.facebook.com",
    "count": 2
@@ -963,11 +968,6 @@
    "count": 1
   },
   {
-   "id": "t.me",
-   "name": "t.me",
-   "count": 1
-  },
-  {
    "id": "www.bing.com",
    "name": "www.bing.com",
    "count": 1
@@ -982,12 +982,12 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3689
+   "count": 3694
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 217
+   "count": 218
   },
   {
    "id": "desktop",
