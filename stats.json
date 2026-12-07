@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-07T03:21Z",
- "total": 4061,
- "last28": 4061,
+ "updated": "2026-12-07T05:37Z",
+ "total": 4074,
+ "last28": 4074,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2093
+   "count": 2100
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 718
+   "count": 724
   },
   {
    "code": "DZ",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-07",
-   13
+   26
   ]
  ],
  "pages": [
@@ -646,12 +646,12 @@
    "count": 77
   },
   {
-   "path": "/book/b38",
+   "path": "/book/b02",
    "count": 63
   },
   {
-   "path": "/book/b02",
-   "count": 60
+   "path": "/book/b38",
+   "count": 63
   },
   {
    "path": "/book/b46",
@@ -675,11 +675,11 @@
   },
   {
    "path": "/book/b32",
-   "count": 38
+   "count": 39
   },
   {
    "path": "/book/b05",
-   "count": 37
+   "count": 38
   },
   {
    "path": "/book/b57",
@@ -695,15 +695,15 @@
   },
   {
    "path": "/book/b55",
+   "count": 27
+  },
+  {
+   "path": "/book/b25",
    "count": 26
   },
   {
    "path": "/book/b66",
    "count": 26
-  },
-  {
-   "path": "/book/b25",
-   "count": 25
   },
   {
    "path": "/book/b68",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2296
+   "count": 2302
   },
   {
    "id": "Telegram Messenger",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3633
+   "count": 3645
   },
   {
    "id": "tablet",
@@ -992,7 +992,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 208
+   "count": 209
   },
   {
    "id": "desktophd",
