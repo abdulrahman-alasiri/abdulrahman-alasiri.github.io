@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-07T15:29Z",
- "total": 4097,
- "last28": 4097,
+ "updated": "2026-12-07T17:23Z",
+ "total": 4109,
+ "last28": 4109,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2120
+   "count": 2128
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 724
+   "count": 727
   },
   {
    "code": "DZ",
@@ -76,7 +76,7 @@
   {
    "code": "FR",
    "name": "France",
-   "count": 31
+   "count": 32
   },
   {
    "code": "NL",
@@ -613,13 +613,13 @@
   ],
   [
    "2026-12-07",
-   49
+   61
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 248
+   "count": 249
   },
   {
    "path": "/book/b01",
@@ -627,7 +627,7 @@
   },
   {
    "path": "/book/b36",
-   "count": 117
+   "count": 118
   },
   {
    "path": "/book/b19",
@@ -635,7 +635,7 @@
   },
   {
    "path": "/book/b29",
-   "count": 105
+   "count": 106
   },
   {
    "path": "/book/b49",
@@ -655,7 +655,7 @@
   },
   {
    "path": "/book/b46",
-   "count": 59
+   "count": 60
   },
   {
    "path": "/book/b03",
@@ -814,15 +814,15 @@
    "count": 9
   },
   {
+   "path": "/book/b12",
+   "count": 9
+  },
+  {
    "path": "/book/b40",
    "count": 8
   },
   {
    "path": "/book/b50",
-   "count": 8
-  },
-  {
-   "path": "/book/b12",
    "count": 8
   },
   {
@@ -866,6 +866,10 @@
    "count": 5
   },
   {
+   "path": "/book/b10",
+   "count": 4
+  },
+  {
    "path": "/book/b23",
    "count": 4
   },
@@ -880,17 +884,13 @@
   {
    "path": "/book/b41",
    "count": 2
-  },
-  {
-   "path": "/book/b10",
-   "count": 2
   }
  ],
  "refs": [
   {
    "id": "",
    "name": "",
-   "count": 2314
+   "count": 2318
   },
   {
    "id": "Telegram Messenger",
@@ -910,7 +910,7 @@
   {
    "id": "search-dra.dt.dbankcloud.com",
    "name": "search-dra.dt.dbankcloud.com",
-   "count": 6
+   "count": 7
   },
   {
    "id": "Google",
@@ -982,12 +982,12 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3664
+   "count": 3673
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 211
+   "count": 214
   },
   {
    "id": "desktop",
