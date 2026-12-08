@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T21:11Z",
- "total": 4183,
- "last28": 4183,
+ "updated": "2026-12-08T22:16Z",
+ "total": 4184,
+ "last28": 4184,
  "countries": [
   {
    "code": "SA",
@@ -184,6 +184,11 @@
    "count": 7
   },
   {
+   "code": "CA",
+   "name": "Canada",
+   "count": 6
+  },
+  {
    "code": "LB",
    "name": "Lebanon",
    "count": 6
@@ -192,11 +197,6 @@
    "code": "MR",
    "name": "Mauritania",
    "count": 6
-  },
-  {
-   "code": "CA",
-   "name": "Canada",
-   "count": 5
   },
   {
    "code": "ES",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2357
+   "count": 2358
   },
   {
    "id": "Telegram Messenger",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3734
+   "count": 3735
   },
   {
    "id": "tablet",
