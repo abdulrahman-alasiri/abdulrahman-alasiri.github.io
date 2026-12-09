@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T01:43Z",
- "total": 4186,
- "last28": 4186,
+ "updated": "2026-12-09T05:57Z",
+ "total": 4197,
+ "last28": 4197,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2168
+   "count": 2172
   },
   {
    "code": "EG",
@@ -36,7 +36,7 @@
   {
    "code": "TR",
    "name": "Turkey",
-   "count": 55
+   "count": 56
   },
   {
    "code": "AE",
@@ -84,13 +84,13 @@
    "count": 31
   },
   {
-   "code": "BH",
-   "name": "Bahrain",
-   "count": 30
-  },
-  {
    "code": "OM",
    "name": "Oman",
+   "count": 31
+  },
+  {
+   "code": "BH",
+   "name": "Bahrain",
    "count": 30
   },
   {
@@ -124,6 +124,11 @@
    "count": 17
   },
   {
+   "code": "PL",
+   "name": "Poland",
+   "count": 16
+  },
+  {
    "code": "GH",
    "name": "Ghana",
    "count": 15
@@ -137,11 +142,6 @@
    "code": "QA",
    "name": "Qatar",
    "count": 13
-  },
-  {
-   "code": "PL",
-   "name": "Poland",
-   "count": 11
   },
   {
    "code": "ET",
@@ -613,17 +613,17 @@
   ],
   [
    "2026-12-09",
-   3
+   14
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 257
+   "count": 258
   },
   {
    "path": "/book/b01",
-   "count": 129
+   "count": 130
   },
   {
    "path": "/book/b36",
@@ -639,7 +639,7 @@
   },
   {
    "path": "/book/b49",
-   "count": 83
+   "count": 84
   },
   {
    "path": "/book/b47",
@@ -683,7 +683,7 @@
   },
   {
    "path": "/book/b57",
-   "count": 33
+   "count": 34
   },
   {
    "path": "/book/b08",
@@ -714,11 +714,11 @@
    "count": 25
   },
   {
-   "path": "/book/b16",
-   "count": 22
+   "path": "/book/b59",
+   "count": 23
   },
   {
-   "path": "/book/b59",
+   "path": "/book/b16",
    "count": 22
   },
   {
@@ -735,7 +735,7 @@
   },
   {
    "path": "/book/b54",
-   "count": 17
+   "count": 19
   },
   {
    "path": "/book/b65",
@@ -890,12 +890,12 @@
   {
    "id": "",
    "name": "",
-   "count": 2360
+   "count": 2364
   },
   {
    "id": "Telegram Messenger",
    "name": "Telegram Messenger",
-   "count": 48
+   "count": 49
   },
   {
    "id": "www.facebook.com",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3737
+   "count": 3748
   },
   {
    "id": "tablet",
