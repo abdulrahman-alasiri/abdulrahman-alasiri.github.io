@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-10T12:54Z",
- "total": 4283,
- "last28": 4283,
+ "updated": "2026-12-10T15:09Z",
+ "total": 4292,
+ "last28": 4292,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2206
+   "count": 2209
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 741
+   "count": 742
   },
   {
    "code": "DZ",
@@ -31,7 +31,7 @@
   {
    "code": "AE",
    "name": "United Arab Emirates",
-   "count": 63
+   "count": 65
   },
   {
    "code": "PS",
@@ -69,13 +69,13 @@
    "count": 42
   },
   {
-   "code": "DE",
-   "name": "Germany",
-   "count": 34
-  },
-  {
    "code": "FR",
    "name": "France",
+   "count": 35
+  },
+  {
+   "code": "DE",
+   "name": "Germany",
    "count": 34
   },
   {
@@ -114,14 +114,14 @@
    "count": 23
   },
   {
-   "code": "TD",
-   "name": "Chad",
+   "code": "LY",
+   "name": "Libya",
    "count": 22
   },
   {
-   "code": "LY",
-   "name": "Libya",
-   "count": 20
+   "code": "TD",
+   "name": "Chad",
+   "count": 22
   },
   {
    "code": "SO",
@@ -613,21 +613,21 @@
   ],
   [
    "2026-12-10",
-   45
+   54
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 264
+   "count": 265
   },
   {
    "path": "/book/b01",
-   "count": 136
+   "count": 137
   },
   {
    "path": "/book/b36",
-   "count": 124
+   "count": 125
   },
   {
    "path": "/book/b19",
@@ -643,7 +643,7 @@
   },
   {
    "path": "/book/b47",
-   "count": 79
+   "count": 80
   },
   {
    "path": "/book/b02",
@@ -655,7 +655,7 @@
   },
   {
    "path": "/book/b46",
-   "count": 60
+   "count": 61
   },
   {
    "path": "/book/b03",
@@ -675,7 +675,7 @@
   },
   {
    "path": "/book/b32",
-   "count": 42
+   "count": 43
   },
   {
    "path": "/book/b05",
@@ -890,12 +890,12 @@
   {
    "id": "",
    "name": "",
-   "count": 2408
+   "count": 2411
   },
   {
    "id": "Telegram Messenger",
    "name": "Telegram Messenger",
-   "count": 49
+   "count": 50
   },
   {
    "id": "www.facebook.com",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3828
+   "count": 3837
   },
   {
    "id": "tablet",
