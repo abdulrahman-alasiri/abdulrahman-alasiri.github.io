@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-11T12:46Z",
- "total": 4350,
- "last28": 4350,
+ "updated": "2026-12-11T15:01Z",
+ "total": 4358,
+ "last28": 4358,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2254
+   "count": 2255
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 747
+   "count": 748
   },
   {
    "code": "DZ",
@@ -36,7 +36,7 @@
   {
    "code": "PS",
    "name": "Palestine",
-   "count": 56
+   "count": 57
   },
   {
    "code": "TR",
@@ -49,6 +49,11 @@
    "count": 49
   },
   {
+   "code": "KW",
+   "name": "Kuwait",
+   "count": 45
+  },
+  {
    "code": "JO",
    "name": "Hashemite Kingdom of Jordan",
    "count": 44
@@ -56,11 +61,6 @@
   {
    "code": "IQ",
    "name": "Iraq",
-   "count": 43
-  },
-  {
-   "code": "KW",
-   "name": "Kuwait",
    "count": 43
   },
   {
@@ -149,6 +149,11 @@
    "count": 10
   },
   {
+   "code": "LB",
+   "name": "Lebanon",
+   "count": 9
+  },
+  {
    "code": "AF",
    "name": "Afghanistan",
    "count": 8
@@ -186,11 +191,6 @@
   {
    "code": "CA",
    "name": "Canada",
-   "count": 6
-  },
-  {
-   "code": "LB",
-   "name": "Lebanon",
    "count": 6
   },
   {
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-11",
-   46
+   54
   ]
  ],
  "pages": [
@@ -623,7 +623,7 @@
   },
   {
    "path": "/book/b01",
-   "count": 139
+   "count": 140
   },
   {
    "path": "/book/b36",
@@ -635,7 +635,7 @@
   },
   {
    "path": "/book/b29",
-   "count": 111
+   "count": 112
   },
   {
    "path": "/book/b49",
@@ -643,19 +643,19 @@
   },
   {
    "path": "/book/b47",
-   "count": 82
+   "count": 83
   },
   {
    "path": "/book/b02",
    "count": 67
   },
   {
-   "path": "/book/b38",
+   "path": "/book/b46",
    "count": 64
   },
   {
-   "path": "/book/b46",
-   "count": 63
+   "path": "/book/b38",
+   "count": 64
   },
   {
    "path": "/book/b03",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2440
+   "count": 2444
   },
   {
    "id": "Telegram Messenger",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3891
+   "count": 3899
   },
   {
    "id": "tablet",
