@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T10:38Z",
- "total": 4396,
- "last28": 4396,
+ "updated": "2026-12-12T12:25Z",
+ "total": 4397,
+ "last28": 4397,
  "countries": [
   {
    "code": "SA",
@@ -56,7 +56,7 @@
   {
    "code": "JO",
    "name": "Hashemite Kingdom of Jordan",
-   "count": 44
+   "count": 45
   },
   {
    "code": "YE",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-12",
-   18
+   19
   ]
  ],
  "pages": [
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2463
+   "count": 2464
   },
   {
    "id": "Telegram Messenger",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3928
+   "count": 3929
   },
   {
    "id": "tablet",
