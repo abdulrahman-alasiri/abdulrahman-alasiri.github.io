@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T18:17Z",
- "total": 4415,
- "last28": 4415,
+ "updated": "2026-12-12T20:37Z",
+ "total": 4416,
+ "last28": 4416,
  "countries": [
   {
    "code": "SA",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-12",
-   37
+   38
   ]
  ],
  "pages": [
@@ -915,7 +915,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 5
+   "count": 6
   },
   {
    "id": "t.co",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3947
+   "count": 3948
   },
   {
    "id": "tablet",
