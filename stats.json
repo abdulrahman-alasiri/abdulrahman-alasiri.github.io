@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T10:46Z",
- "total": 4431,
- "last28": 4431,
+ "updated": "2026-12-13T12:21Z",
+ "total": 4432,
+ "last28": 4432,
  "countries": [
   {
    "code": "SA",
@@ -16,7 +16,7 @@
   {
    "code": "DZ",
    "name": "Algeria",
-   "count": 219
+   "count": 220
   },
   {
    "code": "MA",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-13",
-   15
+   16
   ]
  ],
  "pages": [
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2484
+   "count": 2485
   },
   {
    "id": "Telegram Messenger",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 3962
+   "count": 3963
   },
   {
    "id": "tablet",
