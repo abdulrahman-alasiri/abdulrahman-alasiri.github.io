@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T18:44Z",
- "total": 4544,
- "last28": 4544,
+ "updated": "2026-12-14T20:42Z",
+ "total": 4546,
+ "last28": 4546,
  "countries": [
   {
    "code": "SA",
@@ -101,7 +101,7 @@
   {
    "code": "GB",
    "name": "United Kingdom",
-   "count": 29
+   "count": 30
   },
   {
    "code": "TN",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-14",
-   56
+   58
   ]
  ],
  "pages": [
@@ -623,7 +623,7 @@
   },
   {
    "path": "/book/b01",
-   "count": 182
+   "count": 184
   },
   {
    "path": "/book/b36",
@@ -890,12 +890,12 @@
   {
    "id": "",
    "name": "",
-   "count": 2554
+   "count": 2555
   },
   {
    "id": "Telegram Messenger",
    "name": "Telegram Messenger",
-   "count": 53
+   "count": 54
   },
   {
    "id": "www.facebook.com",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4060
+   "count": 4062
   },
   {
    "id": "tablet",
