@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-14T11:17Z",
- "total": 4521,
- "last28": 4521,
+ "updated": "2026-12-14T14:17Z",
+ "total": 4538,
+ "last28": 4538,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2329
+   "count": 2344
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 781
+   "count": 782
   },
   {
    "code": "DZ",
@@ -21,7 +21,7 @@
   {
    "code": "MA",
    "name": "Morocco",
-   "count": 139
+   "count": 140
   },
   {
    "code": "SY",
@@ -613,17 +613,17 @@
   ],
   [
    "2026-12-14",
-   33
+   50
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 276
+   "count": 277
   },
   {
    "path": "/book/b01",
-   "count": 179
+   "count": 182
   },
   {
    "path": "/book/b36",
@@ -651,7 +651,7 @@
   },
   {
    "path": "/book/b46",
-   "count": 64
+   "count": 65
   },
   {
    "path": "/book/b38",
@@ -662,12 +662,12 @@
    "count": 53
   },
   {
-   "path": "/book/b64",
+   "path": "/book/b27",
    "count": 49
   },
   {
-   "path": "/book/b27",
-   "count": 48
+   "path": "/book/b64",
+   "count": 49
   },
   {
    "path": "/book/b28",
@@ -675,7 +675,7 @@
   },
   {
    "path": "/book/b32",
-   "count": 45
+   "count": 46
   },
   {
    "path": "/book/b05",
@@ -707,31 +707,31 @@
   },
   {
    "path": "/book/b25",
-   "count": 26
+   "count": 27
   },
   {
    "path": "/book/b68",
-   "count": 26
+   "count": 27
   },
   {
    "path": "/book/b59",
-   "count": 25
+   "count": 26
   },
   {
    "path": "/book/b16",
    "count": 23
   },
   {
-   "path": "/book/b54",
-   "count": 21
-  },
-  {
    "path": "/book/b51",
-   "count": 21
+   "count": 22
   },
   {
    "path": "/book/b43",
-   "count": 20
+   "count": 21
+  },
+  {
+   "path": "/book/b54",
+   "count": 21
   },
   {
    "path": "/book/b62",
@@ -759,11 +759,11 @@
   },
   {
    "path": "/book/b60",
-   "count": 15
+   "count": 16
   },
   {
    "path": "/book/b52",
-   "count": 15
+   "count": 16
   },
   {
    "path": "/book/b37",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2544
+   "count": 2549
   },
   {
    "id": "Telegram Messenger",
@@ -982,12 +982,12 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4039
+   "count": 4055
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 241
+   "count": 242
   },
   {
    "id": "desktop",
