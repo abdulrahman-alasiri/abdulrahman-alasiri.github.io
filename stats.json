@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T16:57Z",
- "total": 4543,
- "last28": 4543,
+ "updated": "2026-12-14T18:44Z",
+ "total": 4544,
+ "last28": 4544,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2345
+   "count": 2346
   },
   {
    "code": "EG",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-14",
-   55
+   56
   ]
  ],
  "pages": [
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2553
+   "count": 2554
   },
   {
    "id": "Telegram Messenger",
@@ -982,7 +982,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4059
+   "count": 4060
   },
   {
    "id": "tablet",
