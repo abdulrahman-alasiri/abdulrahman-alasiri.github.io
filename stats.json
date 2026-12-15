@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-15T11:56Z",
- "total": 4570,
- "last28": 4570,
+ "updated": "2026-12-15T14:04Z",
+ "total": 4580,
+ "last28": 4580,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2361
+   "count": 2366
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 790
+   "count": 795
   },
   {
    "code": "DZ",
@@ -613,13 +613,13 @@
   ],
   [
    "2026-12-15",
-   24
+   34
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 278
+   "count": 279
   },
   {
    "path": "/book/b01",
@@ -639,11 +639,11 @@
   },
   {
    "path": "/book/b49",
-   "count": 95
+   "count": 96
   },
   {
    "path": "/book/b47",
-   "count": 89
+   "count": 90
   },
   {
    "path": "/book/b02",
@@ -683,7 +683,7 @@
   },
   {
    "path": "/book/b08",
-   "count": 38
+   "count": 39
   },
   {
    "path": "/book/b57",
@@ -754,6 +754,10 @@
    "count": 17
   },
   {
+   "path": "/book/b20",
+   "count": 17
+  },
+  {
    "path": "/book/b48",
    "count": 17
   },
@@ -763,10 +767,6 @@
   },
   {
    "path": "/book/b52",
-   "count": 16
-  },
-  {
-   "path": "/book/b20",
    "count": 16
   },
   {
@@ -818,6 +818,10 @@
    "count": 10
   },
   {
+   "path": "/book/b58",
+   "count": 9
+  },
+  {
    "path": "/book/b13",
    "count": 9
   },
@@ -830,10 +834,6 @@
    "count": 8
   },
   {
-   "path": "/book/b58",
-   "count": 8
-  },
-  {
    "path": "/book/b50",
    "count": 8
   },
@@ -842,16 +842,16 @@
    "count": 8
   },
   {
+   "path": "/book/b61",
+   "count": 7
+  },
+  {
    "path": "/book/b42",
    "count": 7
   },
   {
    "path": "/book/b21",
    "count": 7
-  },
-  {
-   "path": "/book/b61",
-   "count": 6
   },
   {
    "path": "/book/b15",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2564
+   "count": 2567
   },
   {
    "id": "Telegram Messenger",
@@ -908,14 +908,14 @@
    "count": 11
   },
   {
-   "id": "search-dra.dt.dbankcloud.com",
-   "name": "search-dra.dt.dbankcloud.com",
+   "id": "Google",
+   "name": "Google",
    "count": 7
   },
   {
-   "id": "Google",
-   "name": "Google",
-   "count": 6
+   "id": "search-dra.dt.dbankcloud.com",
+   "name": "search-dra.dt.dbankcloud.com",
+   "count": 7
   },
   {
    "id": "t.co",
@@ -982,17 +982,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4080
+   "count": 4086
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 242
+   "count": 245
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 238
+   "count": 239
   },
   {
    "id": "desktophd",
