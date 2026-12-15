@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T21:31Z",
- "total": 4599,
- "last28": 4599,
+ "updated": "2026-12-15T23:38Z",
+ "total": 4605,
+ "last28": 4605,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2373
+   "count": 2374
   },
   {
    "code": "EG",
@@ -16,7 +16,7 @@
   {
    "code": "DZ",
    "name": "Algeria",
-   "count": 228
+   "count": 229
   },
   {
    "code": "MA",
@@ -126,7 +126,7 @@
   {
    "code": "PL",
    "name": "Poland",
-   "count": 17
+   "count": 21
   },
   {
    "code": "SO",
@@ -623,11 +623,11 @@
   },
   {
    "path": "/book/b01",
-   "count": 187
+   "count": 188
   },
   {
    "path": "/book/b36",
-   "count": 128
+   "count": 129
   },
   {
    "path": "/book/b19",
@@ -651,7 +651,7 @@
   },
   {
    "path": "/book/b46",
-   "count": 65
+   "count": 66
   },
   {
    "path": "/book/b38",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2579
+   "count": 2581
   },
   {
    "id": "Telegram Messenger",
@@ -908,14 +908,14 @@
    "count": 11
   },
   {
-   "id": "search-dra.dt.dbankcloud.com",
-   "name": "search-dra.dt.dbankcloud.com",
+   "id": "Google",
+   "name": "Google",
    "count": 8
   },
   {
-   "id": "Google",
-   "name": "Google",
-   "count": 7
+   "id": "search-dra.dt.dbankcloud.com",
+   "name": "search-dra.dt.dbankcloud.com",
+   "count": 8
   },
   {
    "id": "t.co",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4105
+   "count": 4107
   },
   {
    "id": "tablet",
@@ -997,7 +997,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 239
+   "count": 243
   },
   {
    "id": "desktophd",
