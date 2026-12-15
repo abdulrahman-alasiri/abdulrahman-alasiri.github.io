@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-15T17:46Z",
- "total": 4592,
- "last28": 4592,
+ "updated": "2026-12-15T19:49Z",
+ "total": 4598,
+ "last28": 4598,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2371
+   "count": 2373
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 800
+   "count": 802
   },
   {
    "code": "DZ",
@@ -144,13 +144,13 @@
    "count": 15
   },
   {
-   "code": "ET",
-   "name": "Ethiopia",
-   "count": 13
-  },
-  {
    "code": "LB",
    "name": "Lebanon",
+   "count": 14
+  },
+  {
+   "code": "ET",
+   "name": "Ethiopia",
    "count": 13
   },
   {
@@ -184,6 +184,11 @@
    "count": 7
   },
   {
+   "code": "MR",
+   "name": "Mauritania",
+   "count": 7
+  },
+  {
    "code": "MY",
    "name": "Malaysia",
    "count": 7
@@ -196,11 +201,6 @@
   {
    "code": "ES",
    "name": "Spain",
-   "count": 6
-  },
-  {
-   "code": "MR",
-   "name": "Mauritania",
    "count": 6
   },
   {
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-15",
-   46
+   52
   ]
  ],
  "pages": [
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2573
+   "count": 2578
   },
   {
    "id": "Telegram Messenger",
@@ -976,13 +976,18 @@
    "id": "www.bing.com",
    "name": "www.bing.com",
    "count": 1
+  },
+  {
+   "id": "l.threads.com",
+   "name": "l.threads.com",
+   "count": 1
   }
  ],
  "sizes": [
   {
    "id": "phone",
    "name": "",
-   "count": 4098
+   "count": 4104
   },
   {
    "id": "tablet",
