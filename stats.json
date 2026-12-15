@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-14T22:34Z",
- "total": 4547,
- "last28": 4547,
+ "updated": "2026-12-15T00:31Z",
+ "total": 4555,
+ "last28": 4555,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2347
+   "count": 2349
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 783
+   "count": 789
   },
   {
    "code": "DZ",
@@ -255,10 +255,6 @@
   }
  ],
  "daily": [
-  [
-   "2026-09-16",
-   0
-  ],
   [
    "2026-09-17",
    0
@@ -614,6 +610,10 @@
   [
    "2026-12-14",
    58
+  ],
+  [
+   "2026-12-15",
+   9
   ]
  ],
  "pages": [
@@ -623,7 +623,7 @@
   },
   {
    "path": "/book/b01",
-   "count": 184
+   "count": 185
   },
   {
    "path": "/book/b36",
@@ -639,7 +639,7 @@
   },
   {
    "path": "/book/b49",
-   "count": 94
+   "count": 95
   },
   {
    "path": "/book/b47",
@@ -766,23 +766,23 @@
    "count": 16
   },
   {
+   "path": "/book/b14",
+   "count": 15
+  },
+  {
+   "path": "/book/b20",
+   "count": 15
+  },
+  {
    "path": "/book/b37",
    "count": 14
   },
   {
-   "path": "/book/b14",
-   "count": 14
-  },
-  {
-   "path": "/book/b20",
+   "path": "/book/b24",
    "count": 14
   },
   {
    "path": "/book/b45",
-   "count": 13
-  },
-  {
-   "path": "/book/b24",
    "count": 13
   },
   {
@@ -806,15 +806,15 @@
    "count": 10
   },
   {
+   "path": "/book/b12",
+   "count": 10
+  },
+  {
    "path": "/book/b30",
    "count": 10
   },
   {
    "path": "/book/b33",
-   "count": 9
-  },
-  {
-   "path": "/book/b12",
    "count": 9
   },
   {
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2556
+   "count": 2558
   },
   {
    "id": "Telegram Messenger",
@@ -948,6 +948,11 @@
    "count": 2
   },
   {
+   "id": "www.petalsearch.com",
+   "name": "www.petalsearch.com",
+   "count": 2
+  },
+  {
    "id": "bing.com",
    "name": "bing.com",
    "count": 1
@@ -971,18 +976,13 @@
    "id": "www.bing.com",
    "name": "www.bing.com",
    "count": 1
-  },
-  {
-   "id": "www.petalsearch.com",
-   "name": "www.petalsearch.com",
-   "count": 1
   }
  ],
  "sizes": [
   {
    "id": "phone",
    "name": "",
-   "count": 4063
+   "count": 4065
   },
   {
    "id": "tablet",
@@ -992,7 +992,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 232
+   "count": 238
   },
   {
    "id": "desktophd",
