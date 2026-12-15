@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T19:49Z",
- "total": 4598,
- "last28": 4598,
+ "updated": "2026-12-15T21:31Z",
+ "total": 4599,
+ "last28": 4599,
  "countries": [
   {
    "code": "SA",
@@ -59,14 +59,14 @@
    "count": 46
   },
   {
-   "code": "YE",
-   "name": "Yemen",
+   "code": "JO",
+   "name": "Hashemite Kingdom of Jordan",
    "count": 46
   },
   {
-   "code": "JO",
-   "name": "Hashemite Kingdom of Jordan",
-   "count": 45
+   "code": "YE",
+   "name": "Yemen",
+   "count": 46
   },
   {
    "code": "FR",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-15",
-   52
+   53
   ]
  ],
  "pages": [
@@ -691,7 +691,7 @@
   },
   {
    "path": "/book/b67",
-   "count": 30
+   "count": 31
   },
   {
    "path": "/book/b55",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2578
+   "count": 2579
   },
   {
    "id": "Telegram Messenger",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4104
+   "count": 4105
   },
   {
    "id": "tablet",
