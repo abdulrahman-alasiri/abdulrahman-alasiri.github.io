@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T10:04Z",
- "total": 4655,
- "last28": 4655,
+ "updated": "2026-12-17T10:58Z",
+ "total": 4656,
+ "last28": 4656,
  "countries": [
   {
    "code": "SA",
@@ -159,6 +159,11 @@
    "count": 8
   },
   {
+   "code": "MR",
+   "name": "Mauritania",
+   "count": 8
+  },
+  {
    "code": "NG",
    "name": "Nigeria",
    "count": 8
@@ -181,11 +186,6 @@
   {
    "code": "ID",
    "name": "Indonesia",
-   "count": 7
-  },
-  {
-   "code": "MR",
-   "name": "Mauritania",
    "count": 7
   },
   {
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-17",
-   26
+   27
   ]
  ],
  "pages": [
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2606
+   "count": 2607
   },
   {
    "id": "Telegram Messenger",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4153
+   "count": 4154
   },
   {
    "id": "tablet",
