@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T07:22Z",
- "total": 4653,
- "last28": 4653,
+ "updated": "2026-12-17T09:07Z",
+ "total": 4654,
+ "last28": 4654,
  "countries": [
   {
    "code": "SA",
@@ -134,6 +134,11 @@
    "count": 17
   },
   {
+   "code": "LB",
+   "name": "Lebanon",
+   "count": 16
+  },
+  {
    "code": "QA",
    "name": "Qatar",
    "count": 16
@@ -141,11 +146,6 @@
   {
    "code": "GH",
    "name": "Ghana",
-   "count": 15
-  },
-  {
-   "code": "LB",
-   "name": "Lebanon",
    "count": 15
   },
   {
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-17",
-   24
+   25
   ]
  ],
  "pages": [
@@ -643,7 +643,7 @@
   },
   {
    "path": "/book/b47",
-   "count": 93
+   "count": 94
   },
   {
    "path": "/book/b02",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2605
+   "count": 2606
   },
   {
    "id": "Telegram Messenger",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4151
+   "count": 4152
   },
   {
    "id": "tablet",
