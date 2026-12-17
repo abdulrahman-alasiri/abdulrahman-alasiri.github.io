@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T09:07Z",
- "total": 4654,
- "last28": 4654,
+ "updated": "2026-12-17T10:04Z",
+ "total": 4655,
+ "last28": 4655,
  "countries": [
   {
    "code": "SA",
@@ -11,7 +11,7 @@
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 806
+   "count": 807
   },
   {
    "code": "DZ",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-17",
-   25
+   26
   ]
  ],
  "pages": [
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4152
+   "count": 4153
   },
   {
    "id": "tablet",
