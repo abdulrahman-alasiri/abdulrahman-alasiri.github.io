@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T14:08Z",
- "total": 4717,
- "last28": 4717,
+ "updated": "2026-12-18T15:00Z",
+ "total": 4718,
+ "last28": 4718,
  "countries": [
   {
    "code": "SA",
@@ -111,7 +111,7 @@
   {
    "code": "LY",
    "name": "Libya",
-   "count": 25
+   "count": 26
   },
   {
    "code": "PL",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-18",
-   41
+   42
   ]
  ],
  "pages": [
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2640
+   "count": 2641
   },
   {
    "id": "Telegram Messenger",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4206
+   "count": 4207
   },
   {
    "id": "tablet",
