@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T09:06Z",
- "total": 4695,
- "last28": 4695,
+ "updated": "2026-12-18T10:02Z",
+ "total": 4696,
+ "last28": 4696,
  "countries": [
   {
    "code": "SA",
@@ -44,13 +44,13 @@
    "count": 58
   },
   {
-   "code": "IQ",
-   "name": "Iraq",
-   "count": 50
-  },
-  {
    "code": "YE",
    "name": "Yemen",
+   "count": 51
+  },
+  {
+   "code": "IQ",
+   "name": "Iraq",
    "count": 50
   },
   {
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-18",
-   19
+   20
   ]
  ],
  "pages": [
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2631
+   "count": 2632
   },
   {
    "id": "Telegram Messenger",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4186
+   "count": 4187
   },
   {
    "id": "tablet",
