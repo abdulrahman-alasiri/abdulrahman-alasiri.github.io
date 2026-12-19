@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T20:51Z",
- "total": 4772,
- "last28": 4772,
+ "updated": "2026-12-19T21:48Z",
+ "total": 4774,
+ "last28": 4774,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2451
+   "count": 2453
   },
   {
    "code": "EG",
@@ -643,7 +643,7 @@
   },
   {
    "path": "/book/b47",
-   "count": 94
+   "count": 95
   },
   {
    "path": "/book/b02",
@@ -742,12 +742,12 @@
    "count": 21
   },
   {
-   "path": "/book/b09",
+   "path": "/book/b44",
    "count": 20
   },
   {
-   "path": "/book/b44",
-   "count": 19
+   "path": "/book/b09",
+   "count": 20
   },
   {
    "path": "/book/b39",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4255
+   "count": 4257
   },
   {
    "id": "tablet",
