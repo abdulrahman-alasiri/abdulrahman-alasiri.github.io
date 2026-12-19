@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T13:06Z",
- "total": 4751,
- "last28": 4751,
+ "updated": "2026-12-19T14:50Z",
+ "total": 4753,
+ "last28": 4753,
  "countries": [
   {
    "code": "SA",
@@ -11,7 +11,7 @@
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 831
+   "count": 833
   },
   {
    "code": "DZ",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-19",
-   12
+   14
   ]
  ],
  "pages": [
@@ -726,11 +726,11 @@
    "count": 23
   },
   {
-   "path": "/book/b62",
-   "count": 22
+   "path": "/book/b51",
+   "count": 23
   },
   {
-   "path": "/book/b51",
+   "path": "/book/b62",
    "count": 22
   },
   {
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2658
+   "count": 2659
   },
   {
    "id": "Telegram Messenger",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4236
+   "count": 4238
   },
   {
    "id": "tablet",
