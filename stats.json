@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T21:11Z",
- "total": 4849,
- "last28": 4849,
+ "updated": "2026-12-20T22:00Z",
+ "total": 4850,
+ "last28": 4850,
  "countries": [
   {
    "code": "SA",
@@ -44,14 +44,14 @@
    "count": 58
   },
   {
-   "code": "US",
-   "name": "United States",
+   "code": "IQ",
+   "name": "Iraq",
    "count": 52
   },
   {
-   "code": "IQ",
-   "name": "Iraq",
-   "count": 51
+   "code": "US",
+   "name": "United States",
+   "count": 52
   },
   {
    "code": "YE",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4329
+   "count": 4330
   },
   {
    "id": "tablet",
