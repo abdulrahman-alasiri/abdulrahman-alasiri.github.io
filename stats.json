@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T01:27Z",
- "total": 4892,
- "last28": 4892,
+ "updated": "2026-12-22T03:08Z",
+ "total": 4894,
+ "last28": 4894,
  "countries": [
   {
    "code": "SA",
@@ -11,7 +11,7 @@
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 865
+   "count": 867
   },
   {
    "code": "DZ",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-22",
-   7
+   9
   ]
  ],
  "pages": [
@@ -623,7 +623,7 @@
   },
   {
    "path": "/book/b01",
-   "count": 209
+   "count": 210
   },
   {
    "path": "/book/b36",
@@ -925,7 +925,7 @@
   {
    "id": "web.telegram.org",
    "name": "web.telegram.org",
-   "count": 4
+   "count": 5
   },
   {
    "id": "ir.ilmili.telegraph",
@@ -997,7 +997,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 266
+   "count": 268
   },
   {
    "id": "desktophd",
