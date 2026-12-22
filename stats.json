@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-22T20:59Z",
- "total": 4928,
- "last28": 4928,
+ "updated": "2026-12-22T21:54Z",
+ "total": 4947,
+ "last28": 4947,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2533
+   "count": 2544
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 873
+   "count": 875
   },
   {
    "code": "DZ",
@@ -21,7 +21,7 @@
   {
    "code": "MA",
    "name": "Morocco",
-   "count": 153
+   "count": 154
   },
   {
    "code": "SY",
@@ -44,13 +44,13 @@
    "count": 58
   },
   {
-   "code": "IQ",
-   "name": "Iraq",
-   "count": 52
-  },
-  {
    "code": "US",
    "name": "United States",
+   "count": 53
+  },
+  {
+   "code": "IQ",
+   "name": "Iraq",
    "count": 52
   },
   {
@@ -66,7 +66,7 @@
   {
    "code": "KW",
    "name": "Kuwait",
-   "count": 49
+   "count": 50
   },
   {
    "code": "DE",
@@ -101,7 +101,7 @@
   {
    "code": "GB",
    "name": "United Kingdom",
-   "count": 30
+   "count": 31
   },
   {
    "code": "TN",
@@ -111,7 +111,7 @@
   {
    "code": "LY",
    "name": "Libya",
-   "count": 26
+   "count": 28
   },
   {
    "code": "PL",
@@ -626,12 +626,12 @@
    "count": 210
   },
   {
-   "path": "/book/b36",
+   "path": "/book/b19",
    "count": 130
   },
   {
-   "path": "/book/b19",
-   "count": 129
+   "path": "/book/b36",
+   "count": 130
   },
   {
    "path": "/book/b29",
@@ -647,7 +647,7 @@
   },
   {
    "path": "/book/b02",
-   "count": 77
+   "count": 88
   },
   {
    "path": "/book/b46",
@@ -726,11 +726,11 @@
    "count": 24
   },
   {
-   "path": "/book/b62",
-   "count": 23
+   "path": "/book/b51",
+   "count": 24
   },
   {
-   "path": "/book/b51",
+   "path": "/book/b62",
    "count": 23
   },
   {
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2758
+   "count": 2772
   },
   {
    "id": "Telegram Messenger",
@@ -987,12 +987,12 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4389
+   "count": 4406
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 259
+   "count": 261
   },
   {
    "id": "desktop",
