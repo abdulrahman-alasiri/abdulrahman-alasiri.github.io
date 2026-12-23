@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T17:58Z",
- "total": 5032,
- "last28": 5032,
+ "updated": "2026-12-23T19:14Z",
+ "total": 5034,
+ "last28": 5034,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2600
+   "count": 2601
   },
   {
    "code": "EG",
@@ -44,6 +44,11 @@
    "count": 58
   },
   {
+   "code": "JO",
+   "name": "Hashemite Kingdom of Jordan",
+   "count": 53
+  },
+  {
    "code": "US",
    "name": "United States",
    "count": 53
@@ -51,11 +56,6 @@
   {
    "code": "IQ",
    "name": "Iraq",
-   "count": 52
-  },
-  {
-   "code": "JO",
-   "name": "Hashemite Kingdom of Jordan",
    "count": 52
   },
   {
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-23",
-   104
+   106
   ]
  ],
  "pages": [
@@ -635,7 +635,7 @@
   },
   {
    "path": "/book/b29",
-   "count": 119
+   "count": 120
   },
   {
    "path": "/book/b02",
@@ -678,11 +678,11 @@
    "count": 49
   },
   {
-   "path": "/book/b05",
-   "count": 44
+   "path": "/book/b65",
+   "count": 45
   },
   {
-   "path": "/book/b65",
+   "path": "/book/b05",
    "count": 44
   },
   {
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2834
+   "count": 2835
   },
   {
    "id": "Telegram Messenger",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4487
+   "count": 4489
   },
   {
    "id": "tablet",
