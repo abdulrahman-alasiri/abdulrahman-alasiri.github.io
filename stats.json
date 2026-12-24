@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-24T01:27Z",
- "total": 5057,
- "last28": 5057,
+ "updated": "2026-12-24T03:07Z",
+ "total": 5063,
+ "last28": 5063,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2609
+   "count": 2610
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 898
+   "count": 903
   },
   {
    "code": "DZ",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-24",
-   19
+   25
   ]
  ],
  "pages": [
@@ -666,15 +666,15 @@
    "count": 54
   },
   {
+   "path": "/book/b27",
+   "count": 52
+  },
+  {
    "path": "/book/b32",
    "count": 52
   },
   {
    "path": "/book/b28",
-   "count": 51
-  },
-  {
-   "path": "/book/b27",
    "count": 51
   },
   {
@@ -738,6 +738,10 @@
    "count": 23
   },
   {
+   "path": "/book/b09",
+   "count": 22
+  },
+  {
    "path": "/book/b44",
    "count": 21
   },
@@ -746,23 +750,19 @@
    "count": 21
   },
   {
-   "path": "/book/b09",
-   "count": 21
-  },
-  {
    "path": "/book/b39",
    "count": 19
   },
   {
    "path": "/book/b60",
-   "count": 17
-  },
-  {
-   "path": "/book/b20",
-   "count": 17
+   "count": 18
   },
   {
    "path": "/book/b48",
+   "count": 18
+  },
+  {
+   "path": "/book/b20",
    "count": 17
   },
   {
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2845
+   "count": 2846
   },
   {
    "id": "Telegram Messenger",
@@ -903,14 +903,14 @@
    "count": 13
   },
   {
-   "id": "org.telegram.plus",
-   "name": "org.telegram.plus",
+   "id": "Google",
+   "name": "Google",
    "count": 11
   },
   {
-   "id": "Google",
-   "name": "Google",
-   "count": 10
+   "id": "org.telegram.plus",
+   "name": "org.telegram.plus",
+   "count": 11
   },
   {
    "id": "search-dra.dt.dbankcloud.com",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4511
+   "count": 4517
   },
   {
    "id": "tablet",
