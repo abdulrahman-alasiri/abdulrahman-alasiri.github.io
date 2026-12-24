@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T19:56Z",
- "total": 5114,
- "last28": 5114,
+ "updated": "2026-12-24T20:57Z",
+ "total": 5115,
+ "last28": 5115,
  "countries": [
   {
    "code": "SA",
@@ -31,7 +31,7 @@
   {
    "code": "AE",
    "name": "United Arab Emirates",
-   "count": 82
+   "count": 83
   },
   {
    "code": "TR",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-24",
-   76
+   77
   ]
  ],
  "pages": [
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4565
+   "count": 4566
   },
   {
    "id": "tablet",
