@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T10:03Z",
- "total": 5180,
- "last28": 5180,
+ "updated": "2026-12-25T11:00Z",
+ "total": 5187,
+ "last28": 5187,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2667
+   "count": 2672
   },
   {
    "code": "EG",
@@ -16,7 +16,7 @@
   {
    "code": "DZ",
    "name": "Algeria",
-   "count": 269
+   "count": 271
   },
   {
    "code": "MA",
@@ -613,7 +613,7 @@
   ],
   [
    "2026-12-25",
-   65
+   72
   ]
  ],
  "pages": [
@@ -627,7 +627,7 @@
   },
   {
    "path": "/book/b19",
-   "count": 134
+   "count": 135
   },
   {
    "path": "/book/b36",
@@ -647,7 +647,7 @@
   },
   {
    "path": "/book/b65",
-   "count": 102
+   "count": 103
   },
   {
    "path": "/book/b47",
@@ -683,7 +683,7 @@
   },
   {
    "path": "/book/b25",
-   "count": 45
+   "count": 48
   },
   {
    "path": "/book/b05",
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2942
+   "count": 2946
   },
   {
    "id": "Telegram Messenger",
@@ -898,14 +898,14 @@
    "count": 62
   },
   {
-   "id": "www.facebook.com",
-   "name": "www.facebook.com",
+   "id": "Google",
+   "name": "Google",
    "count": 13
   },
   {
-   "id": "Google",
-   "name": "Google",
-   "count": 12
+   "id": "www.facebook.com",
+   "name": "www.facebook.com",
+   "count": 13
   },
   {
    "id": "org.telegram.plus",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4627
+   "count": 4634
   },
   {
    "id": "tablet",
