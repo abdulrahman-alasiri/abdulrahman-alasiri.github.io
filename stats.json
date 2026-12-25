@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T23:52Z",
- "total": 5120,
- "last28": 5120,
+ "updated": "2026-12-25T01:27Z",
+ "total": 5123,
+ "last28": 5123,
  "countries": [
   {
    "code": "SA",
@@ -101,7 +101,7 @@
   {
    "code": "BH",
    "name": "Bahrain",
-   "count": 31
+   "count": 32
   },
   {
    "code": "LY",
@@ -194,6 +194,11 @@
    "count": 7
   },
   {
+   "code": "PH",
+   "name": "Philippines",
+   "count": 7
+  },
+  {
    "code": "CA",
    "name": "Canada",
    "count": 6
@@ -206,11 +211,6 @@
   {
    "code": "IR",
    "name": "Iran",
-   "count": 5
-  },
-  {
-   "code": "PH",
-   "name": "Philippines",
    "count": 5
   },
   {
@@ -255,10 +255,6 @@
   }
  ],
  "daily": [
-  [
-   "2026-09-26",
-   0
-  ],
   [
    "2026-09-27",
    0
@@ -614,6 +610,10 @@
   [
    "2026-12-24",
    77
+  ],
+  [
+   "2026-12-25",
+   8
   ]
  ],
  "pages": [
@@ -651,7 +651,7 @@
   },
   {
    "path": "/book/b65",
-   "count": 80
+   "count": 81
   },
   {
    "path": "/book/b46",
@@ -738,15 +738,15 @@
    "count": 23
   },
   {
+   "path": "/book/b54",
+   "count": 22
+  },
+  {
    "path": "/book/b09",
    "count": 22
   },
   {
    "path": "/book/b44",
-   "count": 21
-  },
-  {
-   "path": "/book/b54",
    "count": 21
   },
   {
@@ -890,7 +890,7 @@
   {
    "id": "",
    "name": "",
-   "count": 2897
+   "count": 2898
   },
   {
    "id": "Telegram Messenger",
@@ -905,7 +905,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 11
+   "count": 12
   },
   {
    "id": "org.telegram.plus",
@@ -987,7 +987,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4571
+   "count": 4574
   },
   {
    "id": "tablet",
