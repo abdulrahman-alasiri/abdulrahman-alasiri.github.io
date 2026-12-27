@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-27T08:58Z",
- "total": 5358,
- "last28": 5359,
+ "updated": "2026-12-27T16:20Z",
+ "total": 5398,
+ "last28": 5398,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2775
+   "count": 2790
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 966
+   "count": 978
   },
   {
    "code": "DZ",
    "name": "Algeria",
-   "count": 271
+   "count": 272
   },
   {
    "code": "MA",
@@ -31,17 +31,17 @@
   {
    "code": "AE",
    "name": "United Arab Emirates",
-   "count": 87
+   "count": 90
   },
   {
    "code": "TR",
    "name": "Turkey",
-   "count": 66
+   "count": 67
   },
   {
    "code": "KW",
    "name": "Kuwait",
-   "count": 64
+   "count": 65
   },
   {
    "code": "PS",
@@ -51,12 +51,12 @@
   {
    "code": "JO",
    "name": "Hashemite Kingdom of Jordan",
-   "count": 56
+   "count": 57
   },
   {
    "code": "US",
    "name": "United States",
-   "count": 55
+   "count": 56
   },
   {
    "code": "IQ",
@@ -139,14 +139,14 @@
    "count": 17
   },
   {
-   "code": "QA",
-   "name": "Qatar",
+   "code": "LB",
+   "name": "Lebanon",
    "count": 17
   },
   {
-   "code": "LB",
-   "name": "Lebanon",
-   "count": 16
+   "code": "QA",
+   "name": "Qatar",
+   "count": 17
   },
   {
    "code": "ET",
@@ -156,7 +156,7 @@
   {
    "code": "MR",
    "name": "Mauritania",
-   "count": 12
+   "count": 13
   },
   {
    "code": "SE",
@@ -166,6 +166,11 @@
   {
    "code": "NG",
    "name": "Nigeria",
+   "count": 9
+  },
+  {
+   "code": "SN",
+   "name": "Senegal",
    "count": 9
   },
   {
@@ -196,11 +201,6 @@
   {
    "code": "PH",
    "name": "Philippines",
-   "count": 7
-  },
-  {
-   "code": "SN",
-   "name": "Senegal",
    "count": 7
   },
   {
@@ -613,13 +613,13 @@
   ],
   [
    "2026-12-27",
-   31
+   70
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 355
+   "count": 356
   },
   {
    "path": "/book/b01",
@@ -627,7 +627,7 @@
   },
   {
    "path": "/book/b65",
-   "count": 162
+   "count": 164
   },
   {
    "path": "/book/b19",
@@ -639,7 +639,7 @@
   },
   {
    "path": "/book/b02",
-   "count": 124
+   "count": 126
   },
   {
    "path": "/book/b29",
@@ -647,7 +647,7 @@
   },
   {
    "path": "/book/b49",
-   "count": 107
+   "count": 108
   },
   {
    "path": "/book/b47",
@@ -655,7 +655,7 @@
   },
   {
    "path": "/book/b25",
-   "count": 84
+   "count": 88
   },
   {
    "path": "/book/b46",
@@ -691,7 +691,7 @@
   },
   {
    "path": "/book/b08",
-   "count": 42
+   "count": 43
   },
   {
    "path": "/book/b57",
@@ -762,6 +762,10 @@
    "count": 18
   },
   {
+   "path": "/book/b69",
+   "count": 17
+  },
+  {
    "path": "/book/b52",
    "count": 17
   },
@@ -802,6 +806,10 @@
    "count": 13
   },
   {
+   "path": "/book/b18",
+   "count": 13
+  },
+  {
    "path": "/book/b33",
    "count": 12
   },
@@ -811,10 +819,6 @@
   },
   {
    "path": "/book/b63",
-   "count": 12
-  },
-  {
-   "path": "/book/b18",
    "count": 12
   },
   {
@@ -894,12 +898,12 @@
   {
    "id": "",
    "name": "",
-   "count": 3076
+   "count": 3106
   },
   {
    "id": "Telegram Messenger",
    "name": "Telegram Messenger",
-   "count": 62
+   "count": 64
   },
   {
    "id": "Google",
@@ -991,17 +995,17 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4795
+   "count": 4830
   },
   {
    "id": "tablet",
    "name": "",
-   "count": 273
+   "count": 274
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 281
+   "count": 284
   },
   {
    "id": "desktophd",
