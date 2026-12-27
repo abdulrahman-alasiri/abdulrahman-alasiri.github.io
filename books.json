@@ -622,6 +622,26 @@
    "category": "الأخلاق والتزكية"
   },
   {
+   "id": "b70",
+   "title": "استمطار الرحمة والمغفرة من خلال الصلاة",
+   "file": "books/book-70.pdf",
+   "cover": "covers/book-70.jpg",
+   "pages": 7,
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "category": "الأخلاق والتزكية"
+  },
+  {
+   "id": "b71",
+   "title": "قواعد قرآنية لحياة بلا قلق",
+   "file": "books/book-71.pdf",
+   "cover": "covers/book-71.jpg",
+   "pages": 34,
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "category": "الأخلاق والتزكية"
+  },
+  {
    "id": "b38",
    "title": "مختصر الحياة الزوجية السعيدة",
    "file": "books/book-38.pdf",
@@ -761,6 +781,16 @@
    "pages": 12,
    "date": "2026-11-28",
    "added": "2026-11-28",
+   "category": "المقالات والخواطر"
+  },
+  {
+   "id": "b69",
+   "title": "تسعة أعشار العافية",
+   "file": "books/book-69.pdf",
+   "cover": "covers/book-69.jpg",
+   "pages": 9,
+   "date": "2026-12-27",
+   "added": "2026-12-27",
    "category": "المقالات والخواطر"
   }
  ]
