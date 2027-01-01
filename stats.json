@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-01T11:23Z",
- "total": 5585,
- "last28": 2127,
+ "updated": "2027-01-01T19:59Z",
+ "total": 5604,
+ "last28": 2146,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 2876
+   "count": 2885
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 1010
+   "count": 1018
   },
   {
    "code": "DZ",
@@ -34,14 +34,14 @@
    "count": 90
   },
   {
+   "code": "IQ",
+   "name": "Iraq",
+   "count": 71
+  },
+  {
    "code": "TR",
    "name": "Turkey",
    "count": 70
-  },
-  {
-   "code": "IQ",
-   "name": "Iraq",
-   "count": 69
   },
   {
    "code": "KW",
@@ -613,13 +613,13 @@
   ],
   [
    "2027-01-01",
-   15
+   34
   ]
  ],
  "pages": [
   {
    "path": "/book/b06",
-   "count": 374
+   "count": 375
   },
   {
    "path": "/book/b01",
@@ -627,11 +627,11 @@
   },
   {
    "path": "/book/b65",
-   "count": 180
+   "count": 183
   },
   {
    "path": "/book/b19",
-   "count": 144
+   "count": 145
   },
   {
    "path": "/book/b02",
@@ -647,7 +647,7 @@
   },
   {
    "path": "/book/b25",
-   "count": 109
+   "count": 110
   },
   {
    "path": "/book/b49",
@@ -735,7 +735,7 @@
   },
   {
    "path": "/book/b62",
-   "count": 25
+   "count": 26
   },
   {
    "path": "/book/b16",
@@ -762,16 +762,16 @@
    "count": 20
   },
   {
+   "path": "/book/b14",
+   "count": 18
+  },
+  {
    "path": "/book/b20",
    "count": 18
   },
   {
    "path": "/book/b48",
    "count": 18
-  },
-  {
-   "path": "/book/b14",
-   "count": 17
   },
   {
    "path": "/book/b52",
@@ -878,20 +878,20 @@
    "count": 6
   },
   {
+   "path": "/book/b71",
+   "count": 5
+  },
+  {
    "path": "/book/b31",
    "count": 5
   },
   {
-   "path": "/book/b10",
+   "path": "/book/b70",
    "count": 4
   },
   {
-   "path": "/book/b71",
-   "count": 3
-  },
-  {
-   "path": "/book/b70",
-   "count": 2
+   "path": "/book/b10",
+   "count": 4
   },
   {
    "path": "/book/b41",
@@ -902,7 +902,7 @@
   {
    "id": "",
    "name": "",
-   "count": 3220
+   "count": 3228
   },
   {
    "id": "Telegram Messenger",
@@ -912,7 +912,7 @@
   {
    "id": "Google",
    "name": "Google",
-   "count": 18
+   "count": 19
   },
   {
    "id": "www.facebook.com",
@@ -999,7 +999,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 4996
+   "count": 5015
   },
   {
    "id": "tablet",
